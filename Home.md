@@ -13,6 +13,6 @@ To install the package, make sure you have the devtools package installed from C
 ```{r}
 library(devtools)
 install_github('jamesthomson/R2D3')
-`
+```
 
 
