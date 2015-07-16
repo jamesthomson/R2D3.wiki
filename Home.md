@@ -10,7 +10,7 @@ D3 functions that produce html files containing D3 visualisations
 
 To install the package, make sure you have the devtools package installed from CRAN then run:
 
-`
+```{r}
 library(devtools)
 install_github('jamesthomson/R2D3')
 `
