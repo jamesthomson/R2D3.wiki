@@ -1,4 +1,4 @@
-![](http://myinspirationinformation.com/wp-content/uploads/2016/01/R2D3-Venn-Image.png)
+![](http://myinspirationinformation.com/wp-content/uploads/2016/01/R2D3-Venn-Image1.png)
 
 Welcome to the R2D3 wiki!
 
