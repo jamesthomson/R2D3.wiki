@@ -1,3 +1,5 @@
+![](http://myinspirationinformation.com/wp-content/uploads/2016/01/R2D3-Venn-Image.png)
+
 Welcome to the R2D3 wiki!
 
 The idea for this package is to convert R objects and data frames into json objects for use in producing a D3 visualisation.
